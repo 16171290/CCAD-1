@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-09T22:54:05.267596+00:00",
+  "fetched_at": "2026-12-11T00:51:20.005316+00:00",
   "source": "Collin County",
   "date_range": {
-    "start": "2026-12-02",
-    "end": "2026-12-09"
+    "start": "2026-12-04",
+    "end": "2026-12-11"
   },
   "total": 0,
   "with_address": 0,
